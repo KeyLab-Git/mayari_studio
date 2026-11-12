@@ -32,6 +32,14 @@ export const metadata: Metadata = {
     default: "Mayari Studios | Independent Game Development Studio",
     template: "%s | Mayari Studios",
   },
+  icons: {
+    icon: {
+      url: "/mayariicon.svg",
+      type: "image/svg+xml",
+    },
+    shortcut: "/mayariicon.svg",
+    apple: "/mayariicon.svg",
+  },
   description:
     "Mayari Studios is an indie game studio founded by John Paul Ganzan. Creators of Side Hustle: Grill and Grind, bringing unique Filipino culture and storytelling to life.",
   keywords: [
