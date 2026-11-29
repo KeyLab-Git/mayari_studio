@@ -34,6 +34,8 @@ export type Game = {
     storeUrl?: string;
     requirements?: Partial<Record<GamePlatform, PlatformRequirements>>;
     privacyPolicy?: {
+        effectiveAt: string;
+        effectiveLabel: string;
         updatedAt: string;
         updatedLabel: string;
     };
@@ -101,8 +103,10 @@ export const OurGamesData: Game[] = [
           },
         },
         privacyPolicy: {
-            updatedAt: "2026-11-22",
-            updatedLabel: "November 22, 2026",
+            effectiveAt: "2026-11-22",
+            effectiveLabel: "November 22, 2026",
+            updatedAt: "2026-11-29",
+            updatedLabel: "November 29, 2026",
         },
     },
     {

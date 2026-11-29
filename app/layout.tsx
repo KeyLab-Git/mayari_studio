@@ -28,6 +28,9 @@ const siteUrl = "https://mayari-studio.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  other: {
+    "appbuildersph-verification": "jkph06hsez5aacdaceqife3ejlp73ghl",
+  },
   title: {
     default: "Mayari Studios | Independent Game Development Studio",
     template: "%s | Mayari Studios",
