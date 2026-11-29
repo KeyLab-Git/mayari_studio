@@ -91,7 +91,17 @@ export default async function GamePrivacyPolicy({ params }: PrivacyPageProps) {
               </section>
               <section aria-labelledby="third-parties">
                 <h2 id="third-parties">5. Third-Party Services</h2>
-                <p>The game may rely on third-party services to provide distribution, payment processing, purchase verification, and online connectivity.</p>
+                <section aria-labelledby="epic-online-services" className="mb-6">
+                  <h3 id="epic-online-services" className="mb-4 text-xl leading-tight text-white">Epic Online Services (EOS)</h3>
+                  <p>Side Hustle: Grill and Grind uses Epic Online Services, provided by Epic Games, to facilitate online multiplayer functionality, private multiplayer rooms, player identification, networking, and voice communication.</p>
+                  <p>Epic Online Services may process player display names, unique user identifiers, IP addresses, device and connection information, multiplayer session information, technical diagnostics, and voice communications necessary to deliver these services.</p>
+                  <p>This information is processed to establish multiplayer connections, synchronize gameplay, facilitate voice communication, maintain service reliability, and support online functionality.</p>
+                  <p>For more information regarding Epic&apos;s data processing and privacy practices, please refer to:</p>
+                  <ul>
+                    <li><a href="https://legal.epicgames.com/epicgames/privacy-policy" target="_blank" rel="noopener noreferrer">Epic Games Privacy Policy</a></li>
+                    <li><a href="https://onlineservices.epicgames.com/services/terms/trust-statement" target="_blank" rel="noopener noreferrer">Epic Online Services Data Privacy, Security and Trust Commitment</a></li>
+                  </ul>
+                </section>
                 <p>Applicable privacy policies include:</p>
                 <ul>
                   <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
